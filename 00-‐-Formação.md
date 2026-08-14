@@ -6,3 +6,8 @@
 [CCTV Camera Installation with NVR | IP Camera, Hikvision NVR & PoE Switch Complete full Installation](https://www.youtube.com/watch?v=ZvDI1IDfBkE) <br>
 [Como ativar Câmera Hikvision e configurar [IP, senha e ONVIF]](https://www.youtube.com/watch?v=IKrhnX1yp4U) <br>
 [HikVision 8-Channel IP Camera Installation & Setup 2025 | Naiwik Tech](https://www.youtube.com/watch?v=VJLgv--g5Uc) <br>
+[Gerenciamento remoto de câmeras com Hik-Partner Pro](https://www.youtube.com/watch?v=xE_Ht9oSuIE&list=PLskcjFmlBySDl8y5l4cjJhQi2MWsPyn5e&index=3) <br>
+
+**Outros**
+
+????
