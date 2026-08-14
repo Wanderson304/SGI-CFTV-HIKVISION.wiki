@@ -1,3 +1,6 @@
 **Formação**
 
 [Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034&t=96s) <br>
+[Tutorial: Instalação completa de CFTV, câmeras, fonte, HD, Conectores, cabo monitor e DVR Hik Vision](https://www.youtube.com/watch?v=9U9ZFcLuGLM) <br>
+[COMO INSTALAR CAMERAS IP E NVR via REDE](https://www.youtube.com/watch?v=SzYEKYB6odE) <br>
+[CCTV Camera Installation with NVR | IP Camera, Hikvision NVR & PoE Switch Complete full Installation](https://www.youtube.com/watch?v=ZvDI1IDfBkE) <br>
