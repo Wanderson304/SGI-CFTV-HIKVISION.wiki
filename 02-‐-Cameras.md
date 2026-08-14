@@ -8,3 +8,4 @@
 
 **Outros**
 
+[Como usar um NVR para ativar uma Câmera IP | Hikvision](https://www.youtube.com/watch?v=Y20bn-ptLJA) <br>
