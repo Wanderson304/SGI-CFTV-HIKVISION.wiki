@@ -4,5 +4,5 @@
 [Tutorial: Instalação completa de CFTV, câmeras, fonte, HD, Conectores, cabo monitor e DVR Hik Vision](https://www.youtube.com/watch?v=9U9ZFcLuGLM) <br>
 [COMO INSTALAR CAMERAS IP E NVR via REDE](https://www.youtube.com/watch?v=SzYEKYB6odE) <br>
 [CCTV Camera Installation with NVR | IP Camera, Hikvision NVR & PoE Switch Complete full Installation](https://www.youtube.com/watch?v=ZvDI1IDfBkE) <br>
-[Como ativar Câmera Hikvision e configurar [IP, senha e ONVIF](https://www.youtube.com/watch?v=IKrhnX1yp4U) <br>
+[Como ativar Câmera Hikvision e configurar [IP, senha e ONVIF]](https://www.youtube.com/watch?v=IKrhnX1yp4U) <br>
 [HikVision 8-Channel IP Camera Installation & Setup 2025 | Naiwik Tech](https://www.youtube.com/watch?v=VJLgv--g5Uc) <br>
