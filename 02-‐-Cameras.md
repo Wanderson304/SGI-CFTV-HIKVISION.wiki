@@ -6,6 +6,10 @@
 [Gerenciamento remoto de câmeras com Hik-Partner Pro](https://www.youtube.com/watch?v=xE_Ht9oSuIE&list=PLskcjFmlBySDl8y5l4cjJhQi2MWsPyn5e&index=3) <br>
 [Como encontrar câmera IP da Hikvision na rede (usando SADP)](https://www.youtube.com/watch?v=tJXBcfi9jRU) - [[BASE]] <br>
 
+**Speed Dome**
+
+[Guia de instalação Speed dome Hikvision PanoVu Camera Installation Guide](https://cftvlucrativo.lovable.app/aula/l17) <br>
+
 **Outros**
 
 [Como usar um NVR para ativar uma Câmera IP | Hikvision](https://www.youtube.com/watch?v=Y20bn-ptLJA) <br>
