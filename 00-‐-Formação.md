@@ -12,4 +12,4 @@
 
 **Outros**
 
-????
+[Recuperação senha hikvision (conta Hik Connect via Web)](https://cftvlucrativo.lovable.app/aula/l19) <br>
