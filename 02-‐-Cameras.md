@@ -7,6 +7,10 @@
 [Como encontrar câmera IP da Hikvision na rede (usando SADP)](https://www.youtube.com/watch?v=tJXBcfi9jRU) - [[BASE]] <br>
 [Guia de Instalação Câmera Hikvision IP DS-2CD4A26FWD-IZS](https://cftvlucrativo.lovable.app/aula/l22) - [[BASE]] <br>
 
+**Canhão**
+
+[Guia de Instalação Câmera Hikvision IP DS-2CD4A26FWD-IZS](https://cftvlucrativo.lovable.app/aula/l22) - [[BASE]] <br>
+
 **Speed Dome**
 
 [Guia de instalação Speed dome Hikvision PanoVu Camera Installation Guide](https://cftvlucrativo.lovable.app/aula/l17) <br>
